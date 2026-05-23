@@ -1,0 +1,45 @@
+# ============================================================
+#  Supermarket Management System — .gitignore
+# ============================================================
+
+# ── Java compiled output ────────────────────────────────────
+*.class
+*.jar
+
+# ── NetBeans build / dist folders ───────────────────────────
+build/
+dist/
+nbproject/private/
+
+# ── Large executable / binary ───────────────────────────────
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ── IDE / editor files ──────────────────────────────────────
+*.iml
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/
+
+# ── OS files ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & temp ─────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ── Package archives ────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
+*.7z
